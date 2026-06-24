@@ -1,0 +1,204 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+footer{
+    text-align: center;
+    height: 70px;
+    background-color: rgba(38, 45, 57, 1);
+    color: rgba(229, 231, 235, 1);
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header{
+    background-color: rgba(38, 45, 57, 1);
+}
+.hnavbar{
+    padding-top: 20px;
+    padding-bottom: 55px;
+    
+}
+.logo{
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #F9FAF8;
+    margin-left: 75px;
+    margin-right: 750px;
+    display: inline;
+}
+
+.head{
+    
+    display: inline; 
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #E5E7EB;
+    padding: 6px;
+    text-decoration: none;     
+}
+.hdivo{
+     width: 450px;
+     margin-left: 75px;
+}
+.h2div{
+    font-family: "Roboto", sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.pdiv{
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    margin-left: 75px;
+    font-weight: 250;
+    margin: 8px 0 16px 0;
+    color: #E5E7EB;
+}
+
+    .bdiv {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    background-color: #3882F6;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 32px ;
+    cursor: pointer;
+}
+
+.image-placeholder {
+    width: 500px;
+    height: 180px;
+    background-color: #80848d;
+    color: #f9faf8;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    margin-right: 230px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.headerbox{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 100px;
+}
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-container {
+    width: 800px;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+    color: #1F2937;
+    margin: 0;
+}
+
+.quote-author {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1F2937;
+    text-align: right;
+    margin-top: 20px;
+}
+.info-section {
+    padding: 50px 0 100px;
+    text-align: center;
+}
+
+.info-heading {
+    font-family: "Roboto", sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-bottom: 50px;
+}
+
+.info-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    width: 170px;
+}
+
+.info-box {
+    width: 160px;
+    height: 160px;
+    border: 4px solid #3882F6;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    color: #4B5563;
+    margin: 0;
+}
+.cta-section {
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.cta-box {
+    width: 900px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    padding: 50px 100px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-text h3 {
+    margin: 0;
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "Roboto", sans-serif;
+}
+
+.cta-text p {
+    margin: 5px 0 0;
+    color: #E5E7EB;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+}
+
+.cta-button {
+    background-color: transparent;
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    border-radius: 8px;
+    padding: 8px 32px;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: "Roboto", sans-serif;
+    cursor: pointer;
+}
